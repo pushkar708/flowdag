@@ -1,0 +1,11 @@
+{
+  "name": "dag-workflow-automation",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "start": "python3 start.py",
+    "dev": "python3 start.py",
+    "test:backend": "python3 -m pytest backend/tests -v",
+    "build:frontend": "npm --prefix frontend run build"
+  }
+}
